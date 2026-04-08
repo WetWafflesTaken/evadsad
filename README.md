@@ -1,0 +1,2 @@
+# Prueba docker
+Para esta actividad se uso un codigo de python para probar el programa de docker, primero se uso el archivo de python y a traves de la extencion de docker se conecto a docker, en requirements se añadio la libreria pandas
